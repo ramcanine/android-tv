@@ -1,0 +1,16 @@
+#!/bin/bash
+
+# Cast a direct video URL to NVIDIA Shield using VLC + ADB.
+#
+# How to use:
+#   Run: cast "https://example.com/video.mp4"
+#
+# Make sure the Shield is connected with ADB first:
+#   adb connect SHIELD_IP:5555
+
+if [ -z "$1" ]; then
+    echo "Usage: cast <video-url>"
+    exit 1
+fi
+
+adb shell "am start -a android.intent.action.VIEW -d \"$1\" -n org.videolan.vlc/.gui.video.VideoPlayerActivity"

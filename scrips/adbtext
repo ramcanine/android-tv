@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+
+if [[ $# -eq 0 ]]; then
+    echo "Usage: adbtext 'text to type'"
+    exit 1
+fi
+
+text="$1"
+
+# Escape characters that can be interpreted by the Android shell.
+text="${text//\\/\\\\}"
+text="${text//|/\\|}"
+text="${text//&/\\&}"
+text="${text//;/\\;}"
+text="${text//\$/\\$}"
+text="${text//\`/\\\`}"
+text="${text//</\\<}"
+text="${text//>/\\>}"
+
+adb shell input text "$text"
