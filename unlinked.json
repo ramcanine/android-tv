@@ -1,0 +1,14 @@
+[
+    {
+        "name": "FlyStream.apk",
+        "description": "Fly Stream is a free online streaming platform for watching trending, top-rated, and newly released movies and TV shows without requiring an account login",
+        "fileUrl": "https://....",
+        "fileLogoUrl": "https://...."
+    },
+    {
+        "name": "Name of another file here",
+        "description": "Optional description of file here",
+        "fileUrl": "https://....",
+        "fileLogoUrl": "https://...."
+    }
+]
